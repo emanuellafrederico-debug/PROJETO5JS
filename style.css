@@ -1,0 +1,49 @@
+canvas {
+    width: 100% !important;
+    max-width: 1200px;
+    margin: 50px block;
+    padding: 25px;
+    display: block;
+    background: white;  
+}
+
+tr, th {
+    padding: 10px;
+}
+
+table {
+    padding: 10px;
+    border: 2px solid rgb(56, 14, 14);
+    border-radius: 10px;
+    background-color: rgb(255, 247, 246);
+}
+
+h1, h2 {
+    color: rgb(56, 14, 14);
+}
+
+input {
+    border-radius: 5px;
+    width: 100%;
+    max-width: 200px;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    background-color: rgb(255, 247, 246);
+    border: 2px solid rgb(56, 14, 14);
+    color: rgb(17, 3, 3);
+}
+
+button {
+  background-color: rgb(94, 9, 9);
+  border: none;
+  color: rgb(255, 255, 255);
+  border-radius: 5px;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}

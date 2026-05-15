@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>GRÁFICO DE MÉDIA</h1>
+
+    <h2>CADASTRAR ALUNOS</h2>
+
+    <input type="text" id="nome" placeholder="Digite o nome do aluno">
+    <input type="number" id="nota1" placeholder="Digite a primeira nota">
+    <input type="number" id="nota2" placeholder="Digite a segunda nota">
+    <input type="number" id="nota3" placeholder="Digite a terceira nota">
+    <input type="number" id="nota4" placeholder="Digite a quarta nota">
+
+    <br><br>
+
+    <button id="btnAdicionar">Adicionar</button>
+
+    <br><br>
+
+    <table>
+        <thead>
+            <tr>
+                <th> Aluno</th>
+                <th> Primeira nota</th>
+                <th> Segunda nota</th>
+                <th> Terceira nota</th>
+                <th> Quarta nota</th>
+                <th> Média</th>
+                <th> Situação</th>
+            <tbody id="resultado"></tbody>
+            </tr>
+        </thead>
+    </table>
+
+    <br><Br>
+
+    <div>
+        <canvas id="grafico" width="500" height="300"></canvas>
+    </div>
+    
+</body>
+
+</html>
